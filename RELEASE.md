@@ -1,19 +1,23 @@
-# M4A Maker 1.2
+# M4A Maker 1.3
 
 [Indonesia](https://rizkyghofur.github.io/m4amaker-releases/?lang=id) · [English](https://rizkyghofur.github.io/m4amaker-releases/?lang=en)
 
 ## Bahasa Indonesia
 
-- Antarmuka mengikuti bahasa Mac. Pilih bahasa per aplikasi di Pengaturan Sistem → Umum → Bahasa & Wilayah → Aplikasi.
-- Klik **Impor Lagu** untuk memilih satu MP3 atau satu folder termasuk subfolder.
-- Gunakan **Cari Metadata** untuk mencari informasi dan sampul yang belum ada. Pencarian bersifat opsional. Audio tetap di Mac.
+- Tombol Impor Lagu tetap ringkas di tengah jendela.
+- Periksa Pembaruan… tersedia di menu M4A Maker. Saat dibuka, aplikasi juga memeriksa GitHub Releases secara berkala.
+- Pilih Pasang dan Buka Ulang untuk memperbarui setelah pekerjaanmu selesai.
 
-Buka **M4A-Maker.dmg**, lalu seret M4A Maker ke Aplikasi. ZIP tersedia sebagai alternatif. Memerlukan macOS 14 atau lebih baru di Apple Silicon atau Intel. Aplikasi ditandatangani secara ad hoc dan belum dinotarisasi Apple. macOS mungkin memblokirnya saat pertama dibuka.
+Pengguna versi 1.2 dan sebelumnya perlu memasang versi 1.3 secara manual sekali. Buka **M4A-Maker.dmg**, seret M4A Maker ke Aplikasi, lalu keluarkan DMG. Pembaruan berikutnya dapat dipasang dari dalam aplikasi.
+
+Memerlukan macOS 14 atau lebih baru di Apple Silicon atau Intel. Paket ditandatangani secara ad hoc dan belum dinotarisasi Apple. macOS mungkin memblokirnya saat pertama dibuka.
 
 ## English
 
-- The interface follows your Mac’s language. To choose a language for this app, go to System Settings → General → Language & Region → Applications.
-- Open **Import Music** to choose one MP3 or an entire folder, including subfolders.
-- Choose **Find Metadata** to look up missing tags and artwork. Online search is optional. Audio stays on your Mac.
+- The Import Music button stays compact and centered as the window grows.
+- Choose Check for Updates… from the M4A Maker menu. The app also checks GitHub Releases periodically at launch.
+- Choose Install and Relaunch to update when you have finished your work.
 
-Open **M4A-Maker.dmg** and drag M4A Maker into Applications, or use the ZIP. Requires macOS 14 or later on Apple silicon or Intel. The app is ad hoc signed and has not been notarized by Apple. macOS may block it on first launch.
+If you use version 1.2 or earlier, install version 1.3 manually once. Open **M4A-Maker.dmg**, drag M4A Maker to Applications and eject the disk image. Future updates can be installed from the app.
+
+Requires macOS 14 or later on Apple silicon or Intel. The app is ad hoc signed and has not been notarized by Apple. macOS may block it on first launch.
