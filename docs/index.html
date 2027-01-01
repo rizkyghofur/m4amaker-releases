@@ -27,7 +27,7 @@
   "@type": "SoftwareApplication",
   "name": "M4A Maker",
   "description": "Convert MP3 files to AAC in M4A, edit tags and find missing album artwork for iPhone, iPad or iPod. For macOS 14 and later on Apple silicon and Intel.",
-  "softwareVersion": "1.3",
+  "softwareVersion": "1.4",
   "applicationCategory": "MultimediaApplication",
   "operatingSystem": "macOS 14 or later",
   "processorRequirements": "Apple Silicon or Intel",
@@ -287,7 +287,7 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: .5rem 2rem; justify-content:
     <div class="acts">
       <a class="btn" href="https://github.com/rizkyghofur/m4amaker-releases/releases/latest/download/M4A-Maker.dmg">
         <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.500M5 19.500h14"/></svg>
-        <span lang="id">Unduh M4A Maker</span><span lang="en">Download M4A Maker</span> <span class="latest-version">1.3</span>
+        <span lang="id">Unduh M4A Maker</span><span lang="en">Download M4A Maker</span> <span class="latest-version">1.4</span>
       </a>
       <a href="#support"><span lang="id">Dukung proyek ini</span><span lang="en">Support this project</span></a>
     </div>
@@ -320,7 +320,7 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: .5rem 2rem; justify-content:
     </div>
     <div>
       <h3><span lang="id">Cari metadata dan sampul</span><span lang="en">Find tags and artwork</span></h3>
-      <p lang="id">Aktifkan pencarian saat impor atau pilih lagu tertentu. MusicBrainz dan Cover Art Archive membantu melengkapi kolom kosong. Kalau ada beberapa versi, kamu yang memilih.</p><p lang="en">Turn on lookup during import or select individual songs. MusicBrainz and Cover Art Archive help fill empty fields. You choose between ambiguous matches.</p>
+      <p lang="id">Aktifkan pencarian saat impor atau pilih lagu tertentu. Jika MusicBrainz sibuk, aplikasi mencoba iTunes. Sampul tersedia dari Cover Art Archive. Kalau ada beberapa versi, kamu yang memilih.</p><p lang="en">Turn on lookup during import or select individual songs. If MusicBrainz is busy, the app tries iTunes. Artwork comes from Cover Art Archive. You choose between ambiguous matches.</p>
     </div>
     <div>
       <h3><span lang="id">Edit satu album sekaligus</span><span lang="en">Edit a whole album</span></h3>
@@ -332,11 +332,11 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: .5rem 2rem; justify-content:
     </div>
     <div>
       <h3><span lang="id">MP3 asli tetap utuh</span><span lang="en">Keep your original MP3s</span></h3>
-      <p lang="id">Konversi berjalan di Mac. Jika nama file sudah dipakai, aplikasi menambahkan nomor dan menyimpan hasil sebagai file baru.</p><p lang="en">Conversion runs on your Mac. If a filename is taken, the app adds a number and saves a new file.</p>
+      <p lang="id">Ubah nomor trek lalu klik Konversi. Mulai versi 1.4, aplikasi memperbarui hasil yang dikenali jika MP3, bitrate, dan folder tujuan tetap sama.</p><p lang="en">Change the track number and click Convert. Starting with 1.4, the app updates recognized exports when the MP3, bitrate and destination folder stay the same.</p>
     </div>
   </div>
-  <p class="limits" lang="id"><strong>Privasi.</strong> Pencarian online bersifat opsional dan mengirim judul serta artis ke MusicBrainz. Audio tetap di Mac. Simpan MP3 asli karena konversi ulang dapat mengurangi kualitas audio.</p>
-  <p class="limits" lang="en"><strong>Privacy.</strong> Optional online lookup sends song titles and artists to MusicBrainz. Audio stays on your Mac. Keep your original MP3s because re-encoding can reduce audio quality.</p>
+  <p class="limits" lang="id"><strong>Privasi.</strong> Pencarian online bersifat opsional dan mengirim artis dan judul lagu atau album ke MusicBrainz dan, jika perlu, iTunes. Audio tetap di Mac. Simpan MP3 asli karena konversi ulang dapat mengurangi kualitas audio.</p>
+  <p class="limits" lang="en"><strong>Privacy.</strong> Optional online lookup sends artists and song or album titles to MusicBrainz and, if needed, iTunes. Audio stays on your Mac. Keep your original MP3s because re-encoding can reduce audio quality.</p>
 </div></section>
 
 <section id="how-to"><div class="wrap get">
@@ -378,10 +378,12 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: .5rem 2rem; justify-content:
     <h2><span lang="id">Unduh</span><span lang="en">Download</span></h2>
     <a class="btn" href="https://github.com/rizkyghofur/m4amaker-releases/releases/latest/download/M4A-Maker.dmg">
         <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.500M5 19.500h14"/></svg>
-        <span lang="id">Unduh M4A Maker</span><span lang="en">Download M4A Maker</span> <span class="latest-version">1.3</span>
+        <span lang="id">Unduh M4A Maker</span><span lang="en">Download M4A Maker</span> <span class="latest-version">1.4</span>
       </a>
+    <p class="note" lang="id">Sudah memakai versi 1.3? Pilih <strong>M4A Maker → Periksa Pembaruan…</strong>, lalu <strong>Pasang dan Buka Ulang</strong>.</p>
+    <p class="note" lang="en">Already using 1.3? Choose <strong>M4A Maker → Check for Updates…</strong>, then <strong>Install and Relaunch</strong>.</p>
     <dl class="specs">
-      <dt><span lang="id">Versi</span><span lang="en">Version</span></dt><dd><a href="#changelog">1.3</a></dd>
+      <dt><span lang="id">Versi</span><span lang="en">Version</span></dt><dd><a href="#changelog">1.4</a></dd>
       <dt>Format</dt><dd>DMG · <a href="https://github.com/rizkyghofur/m4amaker-releases/releases/latest/download/M4A-Maker-macOS.zip">ZIP</a> · <a href="https://github.com/rizkyghofur/m4amaker-releases/releases/latest/download/SHA256SUMS.txt">SHA-256</a></dd>
       <dt><span lang="id">Sistem</span><span lang="en">System</span></dt><dd><span lang="id">macOS 14 Sonoma atau lebih baru</span><span lang="en">macOS 14 Sonoma or later</span></dd>
       <dt>Mac</dt><dd><span lang="id">Apple Silicon dan Intel</span><span lang="en">Apple silicon and Intel</span></dd>
@@ -410,6 +412,10 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: .5rem 2rem; justify-content:
 <section id="changelog"><div class="wrap get">
   <h2><span lang="id">Riwayat versi</span><span lang="en">Changelog</span></h2>
   <div class="log">
+    <article><h3>1.4</h3>
+      <ul lang="id"><li>iTunes menjadi sumber cadangan untuk metadata.</li><li>Aplikasi memeriksa jumlah trek dan cakram per album.</li><li>Konversi ulang memperbarui hasil yang dikenali. Jika file lama tidak memiliki penanda, aplikasi menyimpan salinan terpisah.</li></ul>
+      <ul lang="en"><li>iTunes is a fallback for metadata searches.</li><li>The app checks track and disc counts by album.</li><li>Converting again updates recognized exports. If the previous file has no marker, the app saves a separate copy.</li></ul>
+    </article>
     <article><h3>1.3</h3>
       <ul lang="id"><li>Tombol Impor Lagu tetap ringkas di tengah jendela.</li><li>Pilih Periksa Pembaruan… di menu M4A Maker atau tunggu pemberitahuan saat aplikasi dibuka.</li><li>Pasang dan Buka Ulang memeriksa paket dari GitHub Releases, lalu memasang pembaruan. Pengguna versi 1.2 atau sebelumnya perlu memasang versi 1.3 sekali secara manual.</li></ul>
       <ul lang="en"><li>The Import Music button stays compact and centered.</li><li>Choose Check for Updates… in the M4A Maker menu or wait for a notification at launch.</li><li>Install and Relaunch checks the package from GitHub Releases before installing it. Users of version 1.2 or earlier need to install 1.3 manually once.</li></ul>
@@ -444,7 +450,7 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: .5rem 2rem; justify-content:
 
 <footer><div class="wrap">
   <span>© 2026 Rizki Abdul Gofur, <a href="https://ridainovasi.com" target="_blank" rel="noopener">RiDa Dev</a></span>
-  <span lang="id">M4A Maker <span class="latest-version">1.3</span> untuk macOS</span><span lang="en">M4A Maker <span class="latest-version">1.3</span> for macOS</span>
+  <span lang="id">M4A Maker <span class="latest-version">1.4</span> untuk macOS</span><span lang="en">M4A Maker <span class="latest-version">1.4</span> for macOS</span>
 </div></footer>
 
 <script>
